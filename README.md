@@ -76,3 +76,23 @@ ping 150.1.7.100
 *Result: Consistent 64-byte replies with <1ms latency.*
 
 ---
+They say you don't really understand a network until you build one from scratch. 🧱
+
+This week, I moved beyond the textbooks and officially deployed my personal Cyber Research Lab. Setting up a secure, isolated environment is the first—and most critical—step for any Ethical Hacker.
+
+The Setup:
+🔹 OS: Parrot OS (The Predator) 🦜
+🔹 Target: Metasploitable (The Prey) 🎯
+🔹 Network: Fully isolated VMNet1 Host-Only Subnet.
+🔹 The Win: Successfully bypassed ICMP restrictions and established a rock-solid, bidirectional link.
+
+It’s one thing to read about vulnerabilities; it’s another to see the "Reply from..." pop up in your terminal, knowing your environment is ready for battle. 🛡️
+
+I’ll be documenting my full technical deep-dive and the solutions to my first assessment on GitHub (Link in comments/bio!).
+
+This is my Week 1 Lab Environment—the foundation for everything coming next.
+
+Stay tuned for more updates as I dive deeper into the world of CEH. 🔗
+
+Follow for more!
+#CyberSecurity #EthicalHacking #CEH #LabSetup #ParrotOS #WomenInTech #InfosecJourney
